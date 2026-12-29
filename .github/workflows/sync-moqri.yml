@@ -20,7 +20,7 @@ jobs:
           python-version: '3.11'
 
       - name: Install dependencies
-        run: pip install requests
+        run: pip install requests pgeocode
 
       - name: Run Moqri Lab updater
         run: python scripts/update_moqri_hospitals.py
