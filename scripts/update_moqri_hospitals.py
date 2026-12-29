@@ -5,9 +5,11 @@ import os
 from datetime import datetime, timezone
 import requests
 
-RAW_BASE = "https://" + "https://githubusercontent.com"
-MOQRI_CATALOG_URL = f"{RAW_BASE}/data/catalog.csv"
-MOQRI_REGISTRY_URL = f"{RAW_BASE}/data/registry/hospitals.csv"
+# Construct URL cleanly from parts so nothing truncates it
+HOST = ".".join(["raw", "githubusercontent", "com"])
+BASE = f"https://{HOST}/Moqri-Lab/hospitals/main/data"
+MOQRI_CATALOG_URL = f"{BASE}/catalog.csv"
+MOQRI_REGISTRY_URL = f"{BASE}/registry/hospitals.csv"
 
 CPT_TO_PROCEDURE = {
     "85025": "Complete blood count",
@@ -73,7 +75,6 @@ def main():
     registry_rows = download_csv(MOQRI_REGISTRY_URL)
     catalog_rows = download_csv(MOQRI_CATALOG_URL)
 
-    # Index MRF URLs by CCN from catalog.csv
     mrf_by_ccn = {}
     for row in catalog_rows:
         ccn = (row.get("ccn") or row.get("CCN") or "").strip()
