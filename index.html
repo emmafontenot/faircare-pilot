@@ -69,5 +69,10 @@ async function syncLiveMoqriData() {
     console.warn('Using local fallback data:', err);
   }
 }
+const demoBox = document.getElementById('demo');
+if (demoBox) {
+  demoBox.checked = false;
+  if (demoBox.parentElement) demoBox.parentElement.style.display = 'none';
+}
 syncLiveMoqriData();
 </script></html>
