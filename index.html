@@ -31,4 +31,43 @@ function isExampleBaseline(){return quoteExample||!$('localQuote').value}functio
 function renderSavings(){let q=baseline();if(!$('localQuote').value)$('quoteLabel').textContent=q?'Automatic fictional home-city benchmark including selected local transport. Not a verified quote.':'No comparable verified local all-in benchmark. Enter your own quote.';let el=$('savingSummary'), away=rows.filter(r=>r.distance>0).sort((a,b)=>a.total-b.total);if(!q){el.innerHTML='<p>Enter your local quote to see medical price differences, travel expenses and potential net savings. We will not invent a local benchmark.</p>';return;}if(!away.length){el.innerHTML='<p>No away-from-home options match your current filters.</p>';return;}let r=away[0], medical=r.medical+(r.extra||0), travel=r.transport+r.hotel, net=q-r.total, max=Math.max(q,r.total), gap=q-medical;el.innerHTML=`<div class="saving-grid"><div><small>Best estimated away-from-home option in these results</small><h2>${r.city}</h2><div class="saving-big" style="${net<=0?'color:#714a22':''}">${net>0?money(net)+' potential savings':net<0?money(-net)+' more expensive':'Break-even'}</div><p>${net>0?Math.round(net/q*100)+'% below your local quote': 'Travel does not reduce the estimated total for this option.'}</p><small>${isExampleBaseline()||!r.record?'Illustrative comparison':'Published medical price vs user-entered quote'} · travel simulated</small></div><div><strong>Stay local · ${money(q)}</strong><div class="saving-bar"><span style="width:${q/max*100}%;background:#8070dc"></span></div><strong>${r.city} · ${money(r.total)}</strong><div class="saving-bar"><span style="width:${medical/max*100}%;background:#8070dc"></span><span style="width:${travel/max*100}%;background:#79cbb1"></span></div><small>■ Medical + known fees ${money(medical)} · Travel ${money(travel)}</small><p>Medical price difference: <strong>${money(gap)}</strong><br>Less selected travel costs: <strong>${money(travel)}</strong><br>Net difference: <strong>${money(net)}</strong></p></div></div><small>Travel break-even budget: ${gap>0?money(gap):'none — medical cost already meets or exceeds local quote'}. ${!$('travel').checked||!$('hotel').checked?'Some travel components are switched off. ':''}Other medical fees, recovery needs and travel expenses may be missing. Confirm equivalent care and all costs before booking.</small>`;}
 function priceChart(){let list=[...rows].sort((a,b)=>a.medical+a.extra-b.medical-b.extra),max=Math.max(1,...list.map(r=>r.medical+r.extra));$('priceChart').innerHTML=list.length?list.map(r=>`<div class="chartrow"><div class="row"><small>${r.city} · ${r.record?'Published listing':'Example'}</small><strong>${money(r.medical+r.extra)}</strong></div><div class="chartbar" style="width:${(r.medical+r.extra)/max*100}%"></div></div>`).join(''):'No prices match.'}
 const densityControl=document.getElementById('density');function applyDensity(value){document.getElementById('results').dataset.density=value;densityControl.value=value;try{localStorage.setItem('faircare-density',value)}catch(e){}}let savedDensity='auto';try{savedDensity=localStorage.getItem('faircare-density')||'auto'}catch(e){}applyDensity(['auto','compact','comfortable'].includes(savedDensity)?savedDensity:'auto');densityControl.addEventListener('change',()=>applyDensity(densityControl.value));
+async function syncLiveMoqriData() {
+  try {
+    const res = await fetch('./data/prices.json?v=' + Date.now());
+    if (!res.ok) return;
+    const payload = await res.json();
+
+    // 1. Add any new cities from data/prices.json into the existing cities & coords arrays
+    const hospMap = payload.national_hospitals || {};
+    Object.entries(hospMap).forEach(([cityState, info]) => {
+      if (!cities.includes(cityState) && Array.isArray(info.coords) && info.coords.length === 2) {
+        cities.push(cityState);
+        coords.push(info.coords);
+        // Extend placeholder cost arrays so existing math never hits undefined
+        Object.values(costs).forEach(arr => {
+          if (Array.isArray(arr)) arr.push(arr[0] || 500);
+        });
+      }
+    });
+
+    // 2. Merge live published offers into the UI's `published` object
+    const pubByCity = payload.published_by_city || {};
+    Object.entries(pubByCity).forEach(([procName, cityDict]) => {
+      if (!published[procName]) published[procName] = {};
+      Object.entries(cityDict).forEach(([cityState, offers]) => {
+        const idx = cities.indexOf(cityState);
+        if (idx !== -1) {
+          published[procName][String(idx)] = offers;
+        }
+      });
+    });
+
+    // 3. Re-render the cards, map, and savings comparison with live data
+    if (typeof render === 'function') render();
+    console.log('Synced live Moqri data:', payload.meta);
+  } catch (err) {
+    console.warn('Using local fallback data:', err);
+  }
+}
+syncLiveMoqriData();
 </script></html>
