@@ -72,20 +72,10 @@ async function syncLiveMoqriData() {
 const demoBox = document.getElementById('demo');
 if (demoBox) {
   demoBox.checked = false;
-  if (demoBox.parentElement) demoBox.parentElement.style.display = 'none';
-}
-const demoBox = document.getElementById('demo');
-if (demoBox) {
-  demoBox.checked = false;
-  if (demoBox.parentElement) demoBox.parentElement.style.display = 'none';
-}
-syncLiveMoqriData();
-const demoBox = document.getElementById('demo');
-if (demoBox) {
-  demoBox.checked = false;
   demoBox.style.display = 'none';
   if (demoBox.parentElement) demoBox.parentElement.style.display = 'none';
   const demoLbl = document.querySelector('label[for="demo"]');
   if (demoLbl) demoLbl.style.display = 'none';
 }
+syncLiveMoqriData();
 </script></html>
