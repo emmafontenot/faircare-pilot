@@ -6,10 +6,10 @@ from bs4 import BeautifulSoup
 from playwright.async_api import async_playwright
 from google import genai
 from pydantic import BaseModel
-from harvesters import TODAY, slugify, harvest_dpc_frontier, harvest_fmma_shophealth
+from harvesters import TODAY, slugify, harvest_all_directories
 
 client = genai.Client(api_key=os.environ.get("GEMINI_API_KEY"))
-BATCH_SIZE = 25
+BATCH_SIZE = 15
 
 class PriceVariant(BaseModel):
     label: str
@@ -29,7 +29,7 @@ class ClinicExtraction(BaseModel):
     services: list[ServiceItem]
 
 async def find_pricing_page(page, base_url: str) -> str:
-    await page.goto(base_url, wait_until="domcontentloaded", timeout=25000)
+    await page.goto(base_url, wait_until="domcontentloaded", timeout=15000)
     soup = BeautifulSoup(await page.content(), "html.parser")
     keywords = ["pricing", "prices", "fees", "membership", "cash-pay", "self-pay", "rates", "services"]
     for a in soup.find_all("a", href=True):
@@ -48,10 +48,11 @@ async def extract_clinic_prices(clinics_batch: list[dict]) -> list[dict]:
         page = await context.new_page()
         for clinic in clinics_batch:
             try:
+                print(f"Checking {clinic['name']} ({clinic['source_url']})...")
                 pricing_url = await find_pricing_page(page, clinic["source_url"])
                 if pricing_url != clinic["source_url"]:
-                    await page.goto(pricing_url, wait_until="domcontentloaded", timeout=25000)
-                await page.wait_for_timeout(2000)
+                    await page.goto(pricing_url, wait_until="domcontentloaded", timeout=15000)
+                await page.wait_for_timeout(1500)
                 body_text = await page.inner_text("body")
                 prompt = (
                     "Extract all published cash-pay medical services, surgical bundles, lab/imaging rates, "
@@ -61,10 +62,10 @@ async def extract_clinic_prices(clinics_batch: list[dict]) -> list[dict]:
                     "Summarize clinic-wide billing rules in clinic_notes. "
                     "If no concrete dollar prices appear, return an empty services list.\n"
                     f"Clinic: {clinic['name']} ({clinic['city_state']})\n"
-                    f"Webpage Text:\n{body_text[:22000]}"
+                    f"Webpage Text:\n{body_text[:20000]}"
                 )
                 resp = client.models.generate_content(
-                    model="gemini-2.5-flash",
+                    model="gemini-3.5-flash-lite",
                     contents=prompt,
                     config={
                         "response_mime_type": "application/json",
@@ -105,7 +106,7 @@ async def main():
             existing_data = json.load(f)
             existing_clinics = existing_data.get("clinics", [])
             seen_ids = {c["id"] for c in existing_clinics}
-    all_candidates = harvest_fmma_shophealth() + harvest_dpc_frontier()
+    all_candidates = await harvest_all_directories()
     new_candidates = []
     for c in all_candidates:
         if c["id"] not in seen_ids:
