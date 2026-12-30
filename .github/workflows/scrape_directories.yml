@@ -1,0 +1,39 @@
+name: Scrape Cash Directories
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 7 * * 0'
+
+permissions:
+  contents: write
+
+jobs:
+  scrape-directories:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: |
+          pip install requests beautifulsoup4 playwright google-genai pydantic
+          playwright install chromium
+
+      - name: Run directory scraper
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python scrape_directories.py
+
+      - name: Commit discovered_clinics.json
+        run: |
+          git config --local user.email "action@github.com"
+          git config --local user.name "GitHub Action"
+          git add discovered_clinics.json
+          git commit -m "Update discovered_clinics.json from cash directories" || exit 0
+          git push
