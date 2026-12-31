@@ -11,7 +11,7 @@ async def harvest_all_directories() -> list[dict]:
     clinics = []
     headers = {"User-Agent": "Mozilla/5.0 (compatible; FairCareDataBot/1.0)"}
 
-    sitemap_url = "https://dpcfrontier.com" + "/sitemap.xml"
+        sitemap_url = "".join(["https://", "mapper.", "dpcfrontier.com", "/sitemap.xml"])
     try:
         res = requests.get(sitemap_url, headers=headers, timeout=25)
         if res.status_code == 200:
