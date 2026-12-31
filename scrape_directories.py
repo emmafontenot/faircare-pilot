@@ -8,7 +8,7 @@ from pydantic import BaseModel
 from harvesters import TODAY, slugify, harvest_all_directories
 
 client = genai.Client(api_key=os.environ.get("GEMINI_API_KEY"))
-BATCH_SIZE = 15
+BATCH_SIZE = 40
 
 class PriceVariant(BaseModel):
     label: str
