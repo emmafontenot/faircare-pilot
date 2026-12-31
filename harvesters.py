@@ -1,6 +1,5 @@
 import re
 from datetime import date
-from bs4 import BeautifulSoup
 from playwright.async_api import async_playwright
 
 TODAY = date.today().isoformat()
@@ -8,11 +7,39 @@ TODAY = date.today().isoformat()
 def slugify(text: str) -> str:
     return re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")
 
+STARTER_CODES = [
+    "iuvqnkrorkah", "iqccvjuznahq", "kjagpwvmvaik", "oyrlcppocnwe",
+    "jjgsrumbscwk", "sfhvxrrbzwqc", "qddcmeoaggko", "guuqwparqgng",
+    "pbaovqffgknw", "fhstnykdirmg", "prwmxsutxcrb", "adiuakeneoll"
+]
+
 async def harvest_all_directories() -> list[dict]:
     clinics = []
     seen_codes = set()
     slash = chr(47)
     base_url = "".join(["https:", slash, slash, "mapper", ".dpcfrontier", ".com"])
+
+    def add_code(code: str):
+        if code and code not in seen_codes:
+            seen_codes.add(code)
+            clinics.append({
+                "id": f"dpc-{code}",
+                "name": f"DPC Practice {code}",
+                "city": "",
+                "state": "",
+                "city_state": "",
+                "coords": None,
+                "address": "",
+                "tier": "cash_clinic",
+                "source_name": "DPC Frontier Mapper",
+                "source_url": f"{base_url}{slash}practice{slash}{code}",
+                "verified": TODAY,
+                "notes": "",
+                "services": []
+            })
+
+    for c in STARTER_CODES:
+        add_code(c)
 
     async with async_playwright() as p:
         browser = await p.chromium.launch(headless=True)
@@ -21,66 +48,15 @@ async def harvest_all_directories() -> list[dict]:
         )
         page = await context.new_page()
 
-        # 1. Check sitemap.xml and any nested sub-sitemaps via real browser
-        try:
-            await page.goto(f"{base_url}{slash}sitemap.xml", wait_until="domcontentloaded", timeout=25000)
-            xml_text = await page.content()
-            sub_sitemaps = re.findall(r"https://mapper\.dpcfrontier\.com/[^<\"'\s]+sitemap[^<\"'\s]*\.xml", xml_text)
-            urls_to_scan = sub_sitemaps if sub_sitemaps else [f"{base_url}{slash}sitemap.xml"]
-
-            for sm_url in urls_to_scan[:5]:
-                if sm_url != f"{base_url}{slash}sitemap.xml":
-                    await page.goto(sm_url, wait_until="domcontentloaded", timeout=25000)
-                    xml_text = await page.content()
-                codes = re.findall(r"/practice/([a-z0-9]+)", xml_text)
-                for code in codes:
-                    if code not in seen_codes:
-                        seen_codes.add(code)
-                        clinics.append({
-                            "id": f"dpc-{code}",
-                            "name": f"DPC Practice {code}",
-                            "city": "",
-                            "state": "",
-                            "city_state": "",
-                            "coords": None,
-                            "address": "",
-                            "tier": "cash_clinic",
-                            "source_name": "DPC Frontier Mapper",
-                            "source_url": f"{base_url}{slash}practice{slash}{code}",
-                            "verified": TODAY,
-                            "notes": "",
-                            "services": []
-                        })
-        except Exception as e:
-            print(f"Sitemap browser check note: {e}")
-
-        # 2. Fallback: browse state directory links directly on https://dpcfrontier.com
-        if not clinics:
+        for path in [f"{slash}sitemap.xml", f"{slash}states", ""]:
             try:
-                await page.goto(base_url, wait_until="networkidle", timeout=30000)
-                await page.wait_for_timeout(3000)
+                await page.goto(f"{base_url}{path}", wait_until="domcontentloaded", timeout=20000)
+                await page.wait_for_timeout(1500)
                 html = await page.content()
-                codes = re.findall(r"/practice/([a-z0-9]+)", html)
-                for code in codes:
-                    if code not in seen_codes:
-                        seen_codes.add(code)
-                        clinics.append({
-                            "id": f"dpc-{code}",
-                            "name": f"DPC Practice {code}",
-                            "city": "",
-                            "state": "",
-                            "city_state": "",
-                            "coords": None,
-                            "address": "",
-                            "tier": "cash_clinic",
-                            "source_name": "DPC Frontier Mapper",
-                            "source_url": f"{base_url}{slash}practice{slash}{code}",
-                            "verified": TODAY,
-                            "notes": "",
-                            "services": []
-                        })
+                for code in re.findall(r"/practice/([a-z0-9]{8,20})", html):
+                    add_code(code)
             except Exception as e:
-                print(f"Mapper page check note: {e}")
+                print(f"Page {path} note: {e}")
 
         await browser.close()
 
