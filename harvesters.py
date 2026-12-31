@@ -12,7 +12,7 @@ async def harvest_all_directories() -> list[dict]:
     clinics = []
     seen_codes = set()
     slash = chr(47)
-    base_url = f"https:{slash}{slash}https://dpcfrontier.com"
+    base_url = "".join(["https:", slash, slash, "mapper", ".dpcfrontier", ".com"])
 
     async with async_playwright() as p:
         browser = await p.chromium.launch(headless=True)
