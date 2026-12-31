@@ -3,5 +3,688 @@
     "schema_version": 1,
     "generated_at": "2026-12-31"
   },
-  "clinics": []
+  "clinics": [
+    {
+      "id": "dpc-iuvqnkrorkah",
+      "name": "Fischer Clinic",
+      "city": "Raleigh",
+      "state": "NC",
+      "city_state": "Raleigh, NC",
+      "coords": null,
+      "address": "417 N. Blount Street",
+      "tier": "cash_clinic",
+      "source_name": "DPC Frontier Mapper",
+      "source_url": "http://www.fischerclinic.com",
+      "verified": "2026-12-31",
+      "notes": "Internal Medicine and Family Medicine practice founded in 2016.",
+      "services": [
+        {
+          "procedure": "Enrollment fee",
+          "service_name": "Enrollment fee",
+          "slug": "enrollment-fee",
+          "price": 75,
+          "variants": [],
+          "inclusions": [],
+          "notes": "One-time enrollment fee.",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "dpc-iqccvjuznahq",
+      "name": "Integrity Medical",
+      "city": "Knoxville",
+      "state": "TN",
+      "city_state": "Knoxville, TN",
+      "coords": null,
+      "address": "4629 Mill Branch Ln",
+      "tier": "cash_clinic",
+      "source_name": "DPC Frontier Mapper",
+      "source_url": "https://www.integritymedicalknox.com",
+      "verified": "2026-12-31",
+      "notes": "Direct Primary Care clinic in Knoxville, Tennessee offering primary care, weight loss management, bioidentical hormone replacement therapy, and anti-aging services.",
+      "services": [
+        {
+          "procedure": "Membership",
+          "service_name": "Monthly Fee For All Ages 16+",
+          "slug": "monthly-fee-for-all-ages-16",
+          "price": 75,
+          "variants": [
+            {
+              "label": "All Ages 16+",
+              "price": 75
+            }
+          ],
+          "inclusions": [
+            "Physician communication",
+            "Text messaging",
+            "Email",
+            "Videochat",
+            "Cell phone calls",
+            "Discounted cash prices for medication",
+            "Discounted cash prices for blood tests",
+            "Discounted cash prices for radiology"
+          ],
+          "notes": "Monthly membership fee for ages 16 and older.",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2026-12-31"
+        },
+        {
+          "procedure": "Fee",
+          "service_name": "Enrollment fee",
+          "slug": "enrollment-fee",
+          "price": 125,
+          "variants": [],
+          "inclusions": [],
+          "notes": "One-time enrollment fee.",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2026-12-31"
+        },
+        {
+          "procedure": "Procedure",
+          "service_name": "Non-member: Acute care",
+          "slug": "non-member-acute-care",
+          "price": 89,
+          "variants": [],
+          "inclusions": [],
+          "notes": "Acute care for non-members.",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2026-12-31"
+        },
+        {
+          "procedure": "Procedure",
+          "service_name": "Non-member: Bioidentical Hormone Replacement",
+          "slug": "non-member-bioidentical-hormone-replacement",
+          "price": 50,
+          "variants": [],
+          "inclusions": [],
+          "notes": "Bioidentical hormone replacement for non-members.",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2026-12-31"
+        },
+        {
+          "procedure": "Procedure",
+          "service_name": "Non-member: Weight Loss Management",
+          "slug": "non-member-weight-loss-management",
+          "price": 50,
+          "variants": [],
+          "inclusions": [],
+          "notes": "Weight loss management for non-members.",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2026-12-31"
+        },
+        {
+          "procedure": "Test",
+          "service_name": "Rapid COVID antibody test",
+          "slug": "rapid-covid-antibody-test",
+          "price": 35,
+          "variants": [],
+          "inclusions": [],
+          "notes": "Rapid COVID antibody test fee.",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "dpc-kjagpwvmvaik",
+      "name": "Family Tree Primary Care",
+      "city": "Oviedo",
+      "state": "FL",
+      "city_state": "Oviedo, FL",
+      "coords": null,
+      "address": "872 Executive Dr",
+      "tier": "cash_clinic",
+      "source_name": "DPC Frontier Mapper",
+      "source_url": "http://www.familytreeprimarycare.com",
+      "verified": "2026-12-31",
+      "notes": "Not currently accepting new patients",
+      "services": [
+        {
+          "procedure": "Membership",
+          "service_name": "Membership prices",
+          "slug": "membership-prices",
+          "price": 240,
+          "variants": [
+            {
+              "label": "0-18",
+              "price": 35
+            },
+            {
+              "label": "19-44",
+              "price": 75
+            },
+            {
+              "label": "45-64",
+              "price": 95
+            },
+            {
+              "label": "65+",
+              "price": 115
+            },
+            {
+              "label": "Family Max (For parents and their minor dependents)",
+              "price": 240
+            }
+          ],
+          "inclusions": [
+            "Physician communication",
+            "Text messaging",
+            "Email",
+            "Videochat",
+            "Cell phone calls",
+            "Home visits",
+            "Zero copays",
+            "Convenient online scheduling options"
+          ],
+          "notes": "Monthly membership tiers vary by age.",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2026-12-31"
+        },
+        {
+          "procedure": "Enrollment Fee",
+          "service_name": "Enrollment fee",
+          "slug": "enrollment-fee",
+          "price": 100,
+          "variants": [],
+          "inclusions": [],
+          "notes": "One-time additional fee.",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "dpc-oyrlcppocnwe",
+      "name": "Summit Family Care",
+      "city": "Lee's Summit",
+      "state": "MO",
+      "city_state": "Lee's Summit, MO",
+      "coords": null,
+      "address": "4031 NE Lakewood Way, Suite 100",
+      "tier": "cash_clinic",
+      "source_name": "DPC Frontier Mapper",
+      "source_url": "http://summitfamilycare.com",
+      "verified": "2026-12-31",
+      "notes": "All inclusive DPC practice. No enrollment fees. No contracts. Anything done in the office is covered by our membership fee.",
+      "services": [
+        {
+          "procedure": "Membership",
+          "service_name": "Monthly Membership",
+          "slug": "monthly-membership",
+          "price": 69.95,
+          "variants": [
+            {
+              "label": "Ages Birth to 17",
+              "price": 34.95
+            },
+            {
+              "label": "Ages 18 to 65",
+              "price": 69.95
+            },
+            {
+              "label": "Ages 65 and up",
+              "price": 99.95
+            },
+            {
+              "label": "Large Family Discount",
+              "price": 2.0
+            },
+            {
+              "label": "Business Discount",
+              "price": 49.95
+            }
+          ],
+          "inclusions": [
+            "Text messaging",
+            "Email",
+            "Cell phone calls",
+            "Home visits",
+            "Anything done in the office"
+          ],
+          "notes": "Group and family discounts available.",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "dpc-jjgsrumbscwk",
+      "name": "Bluebird Health Direct Primary Care",
+      "city": "Kalispell",
+      "state": "MT",
+      "city_state": "Kalispell, MT",
+      "coords": null,
+      "address": "104 Westview Park Place",
+      "tier": "cash_clinic",
+      "source_name": "DPC Frontier Mapper",
+      "source_url": "https://bluebirddpc.com",
+      "verified": "2026-12-31",
+      "notes": "Direct Primary Care clinic offering flat fee monthly healthcare memberships with unlimited access to primary care.",
+      "services": [
+        {
+          "procedure": "Membership",
+          "service_name": "Monthly Membership",
+          "slug": "monthly-membership",
+          "price": 65.0,
+          "variants": [
+            {
+              "label": "Pediatrics",
+              "price": 35.0
+            },
+            {
+              "label": "Adult",
+              "price": 65.0
+            }
+          ],
+          "inclusions": [
+            "Unlimited access to primary care doctor",
+            "Zero copays",
+            "Text messaging",
+            "Email",
+            "Videochat",
+            "Cell phone calls",
+            "Home visits",
+            "Discounted cash prices on medication, blood tests, and radiology"
+          ],
+          "notes": "Flat fee monthly healthcare membership",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "dpc-sfhvxrrbzwqc",
+      "name": "Valor Direct Primary Care",
+      "city": "Las Vegas",
+      "state": "NV",
+      "city_state": "Las Vegas, NV",
+      "coords": null,
+      "address": "9800 W Skye Canyon Park Dr., Suite 170",
+      "tier": "cash_clinic",
+      "source_name": "DPC Frontier Mapper",
+      "source_url": "https://www.valordirectprimarycare.com",
+      "verified": "2026-12-31",
+      "notes": "Veteran owned and operated direct primary care practice in Northwest Las Vegas.",
+      "services": [
+        {
+          "procedure": "Membership",
+          "service_name": "Membership prices",
+          "slug": "membership-prices",
+          "price": 50,
+          "variants": [
+            {
+              "label": "Ages 6 - 18",
+              "price": 50
+            },
+            {
+              "label": "Ages 19 - 39",
+              "price": 100
+            },
+            {
+              "label": "Ages 40 and up",
+              "price": 125
+            }
+          ],
+          "inclusions": [],
+          "notes": "Monthly membership tiers based on age.",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2026-12-31"
+        },
+        {
+          "procedure": "Weight Loss Program",
+          "service_name": "Weight Loss Program for non-members",
+          "slug": "weight-loss-program-for-non-members",
+          "price": 50,
+          "variants": [],
+          "inclusions": [],
+          "notes": "Monthly fee for non-members.",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2026-12-31"
+        },
+        {
+          "procedure": "Enrollment Fee",
+          "service_name": "Enrollment fee",
+          "slug": "enrollment-fee",
+          "price": 100,
+          "variants": [],
+          "inclusions": [],
+          "notes": "One-time enrollment fee.",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2026-12-31"
+        },
+        {
+          "procedure": "Semaglutide",
+          "service_name": "Semaglutide per milligram",
+          "slug": "semaglutide-per-milligram",
+          "price": 30,
+          "variants": [],
+          "inclusions": [],
+          "notes": "Price per milligram.",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2026-12-31"
+        },
+        {
+          "procedure": "Tirzepatide",
+          "service_name": "Tirzepatide per milligram",
+          "slug": "tirzepatide-per-milligram",
+          "price": 10,
+          "variants": [],
+          "inclusions": [],
+          "notes": "Price per milligram.",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "dpc-qddcmeoaggko",
+      "name": "Freedom Family Medicine",
+      "city": "Wilson",
+      "state": "NC",
+      "city_state": "Wilson, NC",
+      "coords": null,
+      "address": "2817 Wooten BLVD SW",
+      "tier": "cash_clinic",
+      "source_name": "DPC Frontier Mapper",
+      "source_url": "http://www.freedomfamilymedicine.com/",
+      "verified": "2026-12-31",
+      "notes": "Direct Primary Care practice in Wilson, NC providing care for all ages from babies to the elderly, including substantial discounts on supplements and HBOT therapy.",
+      "services": [
+        {
+          "procedure": "Membership",
+          "service_name": "Membership prices",
+          "slug": "membership-prices",
+          "price": 30,
+          "variants": [
+            {
+              "label": "kids up to age 18, or through age 22 if still a dependent of an adult member (monthly)",
+              "price": 30
+            },
+            {
+              "label": "kids up to age 18, or through age 22 if still a dependent of an adult member (yearly)",
+              "price": 285
+            },
+            {
+              "label": "adults (monthly)",
+              "price": 50
+            },
+            {
+              "label": "adults (yearly)",
+              "price": 575
+            },
+            {
+              "label": "married couples (monthly)",
+              "price": 90
+            },
+            {
+              "label": "married couples (yearly)",
+              "price": 1035
+            },
+            {
+              "label": "families (at least 1 adult member) (monthly)",
+              "price": 125
+            },
+            {
+              "label": "families (at least 1 adult member) (yearly)",
+              "price": 1435
+            }
+          ],
+          "inclusions": [
+            "Physician communication",
+            "Text messaging",
+            "Email",
+            "Videochat",
+            "Cell phone calls",
+            "Home visits",
+            "Zero copays",
+            "Online scheduling options",
+            "Near-wholesale prices on medications and blood tests"
+          ],
+          "notes": "Discounts for businesses with multiple employees available.",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2026-12-31"
+        },
+        {
+          "procedure": "Per-visit fee",
+          "service_name": "Per-visit fee",
+          "slug": "per-visit-fee",
+          "price": 20,
+          "variants": [],
+          "inclusions": [],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "dpc-guuqwparqgng",
+      "name": "Pine Ridge Family Medicine",
+      "city": "Colorado Springs",
+      "state": "CO",
+      "city_state": "Colorado Springs, CO",
+      "coords": null,
+      "address": "9362 Grand Cordera Parkway #210",
+      "tier": "cash_clinic",
+      "source_name": "DPC Frontier Mapper",
+      "source_url": "http://pineridgefamilymedicine.com/",
+      "verified": "2026-12-31",
+      "notes": "Direct Primary Care in Colorado Springs, CO. Practice reminiscent of old days of true family medicine, caring for all ages and backgrounds, performing procedures, and dispensing medications.",
+      "services": [
+        {
+          "procedure": "Membership",
+          "service_name": "Monthly Membership",
+          "slug": "monthly-membership",
+          "price": 39.0,
+          "variants": [
+            {
+              "label": "Age 0-17",
+              "price": 39.0
+            },
+            {
+              "label": "Age 18-39",
+              "price": 75.0
+            },
+            {
+              "label": "Age 40-64",
+              "price": 95.0
+            },
+            {
+              "label": "Age 65+",
+              "price": 109.0
+            },
+            {
+              "label": "Each additional child after the first enrolled",
+              "price": 25.0
+            }
+          ],
+          "inclusions": [
+            "Physician communication",
+            "Text messaging",
+            "Email",
+            "Videochat",
+            "Cell phone calls",
+            "Home visits",
+            "Discounted cash prices on medication, blood tests, and radiology"
+          ],
+          "notes": "Monthly membership fees based on age tiers.",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2026-12-31"
+        },
+        {
+          "procedure": "Enrollment Fee",
+          "service_name": "Enrollment Fee",
+          "slug": "enrollment-fee",
+          "price": 100.0,
+          "variants": [],
+          "inclusions": [],
+          "notes": "One-time enrollment fee.",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "dpc-pbaovqffgknw",
+      "name": "The Georgia Center for Menopausal Medicine and Direct Primary Care",
+      "city": "Savannah",
+      "state": "GA",
+      "city_state": "Savannah, GA",
+      "coords": null,
+      "address": "15 Lake St, Ste. 160",
+      "tier": "cash_clinic",
+      "source_name": "DPC Frontier Mapper",
+      "source_url": "https://www.menopausalmedicine.com",
+      "verified": "2026-12-31",
+      "notes": "Dr. Pamela Gaudry specializes in gynecology, intimacy counseling, medical ED treatment for men, and general primary care.",
+      "services": [
+        {
+          "procedure": "Registration Fee",
+          "service_name": "One-time Registration Fee",
+          "slug": "one-time-registration-fee",
+          "price": 100,
+          "variants": [],
+          "inclusions": [],
+          "notes": "One-time fee for all new patients",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2026-12-31"
+        },
+        {
+          "procedure": "Membership Plan",
+          "service_name": "Membership Plan",
+          "slug": "membership-plan",
+          "price": 1000,
+          "variants": [
+            {
+              "label": "Annual",
+              "price": 1000
+            },
+            {
+              "label": "Monthly",
+              "price": 100
+            }
+          ],
+          "inclusions": [
+            "Text messaging",
+            "Email",
+            "Cell phone calls",
+            "Home visits",
+            "Discounted cash prices for medication and blood tests",
+            "After hours care"
+          ],
+          "notes": "Patients can elect to pay $1000 up front per year or $100 per month.",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2026-12-31"
+        },
+        {
+          "procedure": "Enrollment fee",
+          "service_name": "Enrollment fee",
+          "slug": "enrollment-fee",
+          "price": 100,
+          "variants": [],
+          "inclusions": [],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2026-12-31"
+        },
+        {
+          "procedure": "Minor Gynecologic Surgery",
+          "service_name": "Minor Gynecologic Surgery on Membership",
+          "slug": "minor-gynecologic-surgery-on-membership",
+          "price": 200,
+          "variants": [],
+          "inclusions": [],
+          "notes": "Rate for members",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2026-12-31"
+        },
+        {
+          "procedure": "Major Gynecologic Surgery",
+          "service_name": "Major Gynecologic Surgery on Membership",
+          "slug": "major-gynecologic-surgery-on-membership",
+          "price": 500,
+          "variants": [],
+          "inclusions": [],
+          "notes": "Rate for members",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2026-12-31"
+        },
+        {
+          "procedure": "MonaLisa Touch",
+          "service_name": "MonaLisa Touch on Membership",
+          "slug": "monalisa-touch-on-membership",
+          "price": 1700,
+          "variants": [],
+          "inclusions": [],
+          "notes": "Rate for members",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2026-12-31"
+        },
+        {
+          "procedure": "Minor Gynecologic Surgery",
+          "service_name": "Minor Gynecologic Surgery off Membership",
+          "slug": "minor-gynecologic-surgery-off-membership",
+          "price": 500,
+          "variants": [],
+          "inclusions": [],
+          "notes": "Rate for non-members (a-la-carte)",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2026-12-31"
+        },
+        {
+          "procedure": "Major Gynecologic Surgery",
+          "service_name": "Major Gynecologic Surgery off Membership",
+          "slug": "major-gynecologic-surgery-off-membership",
+          "price": 1000,
+          "variants": [],
+          "inclusions": [],
+          "notes": "Rate for non-members (a-la-carte)",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2026-12-31"
+        },
+        {
+          "procedure": "MonaLisa Touch",
+          "service_name": "MonaLisaTouch off Membership",
+          "slug": "monalisatouch-off-membership",
+          "price": 2000,
+          "variants": [],
+          "inclusions": [],
+          "notes": "Rate for non-members (a-la-carte)",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2026-12-31"
+        }
+      ]
+    }
+  ]
 }
