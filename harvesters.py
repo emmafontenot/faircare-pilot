@@ -1,17 +1,20 @@
+import random
 import re
 from datetime import date
 from playwright.async_api import async_playwright
 
 TODAY = date.today().isoformat()
 
+STATES = [
+    "AL", "AK", "AZ", "AR", "CA", "CO", "CT", "DE", "DC", "FL",
+    "GA", "HI", "ID", "IL", "IN", "IA", "KS", "KY", "LA", "ME",
+    "MD", "MA", "MI", "MN", "MS", "MO", "MT", "NE", "NV", "NH",
+    "NJ", "NM", "NY", "NC", "ND", "OH", "OK", "OR", "PA", "RI",
+    "SC", "SD", "TN", "TX", "UT", "VT", "VA", "WA", "WV", "WI", "WY"
+]
+
 def slugify(text: str) -> str:
     return re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")
-
-STARTER_CODES = [
-    "iuvqnkrorkah", "iqccvjuznahq", "kjagpwvmvaik", "oyrlcppocnwe",
-    "jjgsrumbscwk", "sfhvxrrbzwqc", "qddcmeoaggko", "guuqwparqgng",
-    "pbaovqffgknw", "fhstnykdirmg", "prwmxsutxcrb", "adiuakeneoll"
-]
 
 async def harvest_all_directories() -> list[dict]:
     clinics = []
@@ -38,8 +41,8 @@ async def harvest_all_directories() -> list[dict]:
                 "services": []
             })
 
-    for c in STARTER_CODES:
-        add_code(c)
+    # Pick 6 random states per run (prioritizing LA & TX on first runs) so every run discovers fresh clinics fast
+    sample_states = ["LA", "TX"] + random.sample([s for s in STATES if s not in ["LA", "TX"]], 4)
 
     async with async_playwright() as p:
         browser = await p.chromium.launch(headless=True)
@@ -48,17 +51,18 @@ async def harvest_all_directories() -> list[dict]:
         )
         page = await context.new_page()
 
-        for path in [f"{slash}sitemap.xml", f"{slash}states", ""]:
+        for st in sample_states:
             try:
-                await page.goto(f"{base_url}{path}", wait_until="domcontentloaded", timeout=20000)
+                state_url = f"{base_url}{slash}state{slash}{st}"
+                await page.goto(state_url, wait_until="networkidle", timeout=20000)
                 await page.wait_for_timeout(1500)
                 html = await page.content()
                 for code in re.findall(r"/practice/([a-z0-9]{8,20})", html):
                     add_code(code)
             except Exception as e:
-                print(f"Page {path} note: {e}")
+                print(f"State {st} check note: {e}")
 
         await browser.close()
 
-    print(f"Harvested {len(clinics)} practice URLs from DPC Frontier Mapper.")
+    print(f"Harvested {len(clinics)} practice URLs across {sample_states}.")
     return clinics
