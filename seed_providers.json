@@ -5,21 +5,21 @@
   },
   "clinics": [
     {
-      "id": "radiologyassist-nationwide",
-      "name": "RadiologyAssist Network",
+      "id": "radiologyassist-dallas-tx",
+      "name": "RadiologyAssist Partner Center (Dallas)",
       "city": "Dallas",
       "state": "TX",
-      "city_state": "Dallas, TX (Nationwide)",
+      "city_state": "Dallas, TX",
       "coords": [
         32.7767,
         -96.797
       ],
-      "address": "Nationwide Outpatient Imaging",
+      "address": "Dallas, TX Outpatient Imaging Center",
       "tier": "cash_clinic",
-      "source_name": "RadiologyAssist",
+      "source_name": "RadiologyAssist Cash Menu",
       "source_url": "https://radiologyassist.com",
       "verified": "2027-01-01",
-      "notes": "All-in cash rate includes scan + radiologist read across 40+ states.",
+      "notes": "All-in cash rate includes facility scan + board-certified radiologist reading fee.",
       "services": [
         {
           "procedure": "Lower-back MRI",
@@ -33,7 +33,7 @@
             },
             {
               "label": "With & Without",
-              "price": 475
+              "price": 465
             }
           ],
           "inclusions": [
@@ -57,7 +57,7 @@
             },
             {
               "label": "With & Without",
-              "price": 485
+              "price": 475
             }
           ],
           "inclusions": [
@@ -86,7 +86,7 @@
         },
         {
           "procedure": "CT Scan",
-          "service_name": "CT Scan",
+          "service_name": "CT Scan (Abdomen, Pelvis, or Chest)",
           "slug": "ct-scan",
           "price": 175,
           "variants": [
@@ -141,16 +141,2280 @@
       ]
     },
     {
-      "id": "green-imaging-houston",
-      "name": "Green Imaging",
+      "id": "jason-health-dallas-tx",
+      "name": "Jason Health \u2014 Quest Diagnostics (Dallas)",
+      "city": "Dallas",
+      "state": "TX",
+      "city_state": "Dallas, TX",
+      "coords": [
+        32.7767,
+        -96.797
+      ],
+      "address": "Quest Diagnostics Patient Service Centers \u2014 Dallas, TX",
+      "tier": "cash_clinic",
+      "source_name": "Jason Health Cash Lab Menu",
+      "source_url": "https://jasonhealth.com",
+      "verified": "2027-01-01",
+      "notes": "Order online without a doctor visit; includes physician lab order + local Quest draw fee.",
+      "services": [
+        {
+          "procedure": "CMP",
+          "service_name": "Comprehensive Metabolic Panel",
+          "slug": "cmp",
+          "price": 23,
+          "variants": [],
+          "inclusions": [
+            "Doctor order",
+            "Quest draw"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        },
+        {
+          "procedure": "Lipid panel",
+          "service_name": "Cholesterol / Lipid Panel",
+          "slug": "lipid-panel",
+          "price": 25,
+          "variants": [],
+          "inclusions": [
+            "Doctor order",
+            "Quest draw"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        },
+        {
+          "procedure": "Urinalysis",
+          "service_name": "Complete Urinalysis",
+          "slug": "urinalysis",
+          "price": 25,
+          "variants": [],
+          "inclusions": [
+            "Doctor order",
+            "Quest lab"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "id": "radiologyassist-houston-tx",
+      "name": "RadiologyAssist Partner Center (Houston)",
       "city": "Houston",
       "state": "TX",
-      "city_state": "Houston, TX (TX & LA Sites)",
+      "city_state": "Houston, TX",
       "coords": [
         29.7604,
         -95.3698
       ],
-      "address": "Houston, Austin, Dallas & Baton Rouge Sites",
+      "address": "Houston, TX Outpatient Imaging Center",
+      "tier": "cash_clinic",
+      "source_name": "RadiologyAssist Cash Menu",
+      "source_url": "https://radiologyassist.com",
+      "verified": "2027-01-01",
+      "notes": "All-in cash rate includes facility scan + board-certified radiologist reading fee.",
+      "services": [
+        {
+          "procedure": "Lower-back MRI",
+          "service_name": "Lumbar Spine MRI",
+          "slug": "lower-back-mri",
+          "price": 275,
+          "variants": [
+            {
+              "label": "No Contrast",
+              "price": 275
+            },
+            {
+              "label": "With & Without",
+              "price": 475
+            }
+          ],
+          "inclusions": [
+            "MRI scan",
+            "Radiologist read"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        },
+        {
+          "procedure": "Brain MRI",
+          "service_name": "Brain MRI",
+          "slug": "brain-mri",
+          "price": 285,
+          "variants": [
+            {
+              "label": "No Contrast",
+              "price": 285
+            },
+            {
+              "label": "With & Without",
+              "price": 485
+            }
+          ],
+          "inclusions": [
+            "MRI scan",
+            "Radiologist read"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        },
+        {
+          "procedure": "Knee MRI",
+          "service_name": "Knee MRI",
+          "slug": "knee-mri",
+          "price": 275,
+          "variants": [],
+          "inclusions": [
+            "MRI scan",
+            "Radiologist read"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        },
+        {
+          "procedure": "CT Scan",
+          "service_name": "CT Scan (Abdomen, Pelvis, or Chest)",
+          "slug": "ct-scan",
+          "price": 185,
+          "variants": [
+            {
+              "label": "No Contrast",
+              "price": 185
+            },
+            {
+              "label": "With Contrast",
+              "price": 305
+            }
+          ],
+          "inclusions": [
+            "CT scan",
+            "Radiologist read"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        },
+        {
+          "procedure": "Ultrasound",
+          "service_name": "Diagnostic Ultrasound",
+          "slug": "ultrasound",
+          "price": 135,
+          "variants": [],
+          "inclusions": [
+            "Ultrasound",
+            "Radiologist read"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        },
+        {
+          "procedure": "Mammogram",
+          "service_name": "3D Screening Mammogram",
+          "slug": "mammogram",
+          "price": 150,
+          "variants": [],
+          "inclusions": [
+            "3D scan",
+            "Radiologist read"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "id": "jason-health-houston-tx",
+      "name": "Jason Health \u2014 Quest Diagnostics (Houston)",
+      "city": "Houston",
+      "state": "TX",
+      "city_state": "Houston, TX",
+      "coords": [
+        29.7604,
+        -95.3698
+      ],
+      "address": "Quest Diagnostics Patient Service Centers \u2014 Houston, TX",
+      "tier": "cash_clinic",
+      "source_name": "Jason Health Cash Lab Menu",
+      "source_url": "https://jasonhealth.com",
+      "verified": "2027-01-01",
+      "notes": "Order online without a doctor visit; includes physician lab order + local Quest draw fee.",
+      "services": [
+        {
+          "procedure": "CMP",
+          "service_name": "Comprehensive Metabolic Panel",
+          "slug": "cmp",
+          "price": 23,
+          "variants": [],
+          "inclusions": [
+            "Doctor order",
+            "Quest draw"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        },
+        {
+          "procedure": "Lipid panel",
+          "service_name": "Cholesterol / Lipid Panel",
+          "slug": "lipid-panel",
+          "price": 25,
+          "variants": [],
+          "inclusions": [
+            "Doctor order",
+            "Quest draw"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        },
+        {
+          "procedure": "Urinalysis",
+          "service_name": "Complete Urinalysis",
+          "slug": "urinalysis",
+          "price": 25,
+          "variants": [],
+          "inclusions": [
+            "Doctor order",
+            "Quest lab"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "id": "radiologyassist-austin-tx",
+      "name": "RadiologyAssist Partner Center (Austin)",
+      "city": "Austin",
+      "state": "TX",
+      "city_state": "Austin, TX",
+      "coords": [
+        30.2672,
+        -97.7431
+      ],
+      "address": "Austin, TX Outpatient Imaging Center",
+      "tier": "cash_clinic",
+      "source_name": "RadiologyAssist Cash Menu",
+      "source_url": "https://radiologyassist.com",
+      "verified": "2027-01-01",
+      "notes": "All-in cash rate includes facility scan + board-certified radiologist reading fee.",
+      "services": [
+        {
+          "procedure": "Lower-back MRI",
+          "service_name": "Lumbar Spine MRI",
+          "slug": "lower-back-mri",
+          "price": 275,
+          "variants": [
+            {
+              "label": "No Contrast",
+              "price": 275
+            },
+            {
+              "label": "With & Without",
+              "price": 475
+            }
+          ],
+          "inclusions": [
+            "MRI scan",
+            "Radiologist read"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        },
+        {
+          "procedure": "Brain MRI",
+          "service_name": "Brain MRI",
+          "slug": "brain-mri",
+          "price": 285,
+          "variants": [
+            {
+              "label": "No Contrast",
+              "price": 285
+            },
+            {
+              "label": "With & Without",
+              "price": 485
+            }
+          ],
+          "inclusions": [
+            "MRI scan",
+            "Radiologist read"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        },
+        {
+          "procedure": "Knee MRI",
+          "service_name": "Knee MRI",
+          "slug": "knee-mri",
+          "price": 275,
+          "variants": [],
+          "inclusions": [
+            "MRI scan",
+            "Radiologist read"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        },
+        {
+          "procedure": "CT Scan",
+          "service_name": "CT Scan (Abdomen, Pelvis, or Chest)",
+          "slug": "ct-scan",
+          "price": 185,
+          "variants": [
+            {
+              "label": "No Contrast",
+              "price": 185
+            },
+            {
+              "label": "With Contrast",
+              "price": 305
+            }
+          ],
+          "inclusions": [
+            "CT scan",
+            "Radiologist read"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        },
+        {
+          "procedure": "Ultrasound",
+          "service_name": "Diagnostic Ultrasound",
+          "slug": "ultrasound",
+          "price": 135,
+          "variants": [],
+          "inclusions": [
+            "Ultrasound",
+            "Radiologist read"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        },
+        {
+          "procedure": "Mammogram",
+          "service_name": "3D Screening Mammogram",
+          "slug": "mammogram",
+          "price": 150,
+          "variants": [],
+          "inclusions": [
+            "3D scan",
+            "Radiologist read"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "id": "jason-health-austin-tx",
+      "name": "Jason Health \u2014 Quest Diagnostics (Austin)",
+      "city": "Austin",
+      "state": "TX",
+      "city_state": "Austin, TX",
+      "coords": [
+        30.2672,
+        -97.7431
+      ],
+      "address": "Quest Diagnostics Patient Service Centers \u2014 Austin, TX",
+      "tier": "cash_clinic",
+      "source_name": "Jason Health Cash Lab Menu",
+      "source_url": "https://jasonhealth.com",
+      "verified": "2027-01-01",
+      "notes": "Order online without a doctor visit; includes physician lab order + local Quest draw fee.",
+      "services": [
+        {
+          "procedure": "CMP",
+          "service_name": "Comprehensive Metabolic Panel",
+          "slug": "cmp",
+          "price": 23,
+          "variants": [],
+          "inclusions": [
+            "Doctor order",
+            "Quest draw"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        },
+        {
+          "procedure": "Lipid panel",
+          "service_name": "Cholesterol / Lipid Panel",
+          "slug": "lipid-panel",
+          "price": 25,
+          "variants": [],
+          "inclusions": [
+            "Doctor order",
+            "Quest draw"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        },
+        {
+          "procedure": "Urinalysis",
+          "service_name": "Complete Urinalysis",
+          "slug": "urinalysis",
+          "price": 25,
+          "variants": [],
+          "inclusions": [
+            "Doctor order",
+            "Quest lab"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "id": "radiologyassist-baton-rouge-la",
+      "name": "RadiologyAssist Partner Center (Baton Rouge)",
+      "city": "Baton Rouge",
+      "state": "LA",
+      "city_state": "Baton Rouge, LA",
+      "coords": [
+        30.4515,
+        -91.1871
+      ],
+      "address": "Baton Rouge, LA Outpatient Imaging Center",
+      "tier": "cash_clinic",
+      "source_name": "RadiologyAssist Cash Menu",
+      "source_url": "https://radiologyassist.com",
+      "verified": "2027-01-01",
+      "notes": "All-in cash rate includes facility scan + board-certified radiologist reading fee.",
+      "services": [
+        {
+          "procedure": "Lower-back MRI",
+          "service_name": "Lumbar Spine MRI",
+          "slug": "lower-back-mri",
+          "price": 285,
+          "variants": [
+            {
+              "label": "No Contrast",
+              "price": 285
+            },
+            {
+              "label": "With & Without",
+              "price": 485
+            }
+          ],
+          "inclusions": [
+            "MRI scan",
+            "Radiologist read"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        },
+        {
+          "procedure": "Brain MRI",
+          "service_name": "Brain MRI",
+          "slug": "brain-mri",
+          "price": 295,
+          "variants": [
+            {
+              "label": "No Contrast",
+              "price": 295
+            },
+            {
+              "label": "With & Without",
+              "price": 495
+            }
+          ],
+          "inclusions": [
+            "MRI scan",
+            "Radiologist read"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        },
+        {
+          "procedure": "Knee MRI",
+          "service_name": "Knee MRI",
+          "slug": "knee-mri",
+          "price": 285,
+          "variants": [],
+          "inclusions": [
+            "MRI scan",
+            "Radiologist read"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        },
+        {
+          "procedure": "CT Scan",
+          "service_name": "CT Scan (Abdomen, Pelvis, or Chest)",
+          "slug": "ct-scan",
+          "price": 190,
+          "variants": [
+            {
+              "label": "No Contrast",
+              "price": 190
+            },
+            {
+              "label": "With Contrast",
+              "price": 310
+            }
+          ],
+          "inclusions": [
+            "CT scan",
+            "Radiologist read"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        },
+        {
+          "procedure": "Ultrasound",
+          "service_name": "Diagnostic Ultrasound",
+          "slug": "ultrasound",
+          "price": 135,
+          "variants": [],
+          "inclusions": [
+            "Ultrasound",
+            "Radiologist read"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        },
+        {
+          "procedure": "Mammogram",
+          "service_name": "3D Screening Mammogram",
+          "slug": "mammogram",
+          "price": 150,
+          "variants": [],
+          "inclusions": [
+            "3D scan",
+            "Radiologist read"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "id": "jason-health-baton-rouge-la",
+      "name": "Jason Health \u2014 Quest Diagnostics (Baton Rouge)",
+      "city": "Baton Rouge",
+      "state": "LA",
+      "city_state": "Baton Rouge, LA",
+      "coords": [
+        30.4515,
+        -91.1871
+      ],
+      "address": "Quest Diagnostics Patient Service Centers \u2014 Baton Rouge, LA",
+      "tier": "cash_clinic",
+      "source_name": "Jason Health Cash Lab Menu",
+      "source_url": "https://jasonhealth.com",
+      "verified": "2027-01-01",
+      "notes": "Order online without a doctor visit; includes physician lab order + local Quest draw fee.",
+      "services": [
+        {
+          "procedure": "CMP",
+          "service_name": "Comprehensive Metabolic Panel",
+          "slug": "cmp",
+          "price": 23,
+          "variants": [],
+          "inclusions": [
+            "Doctor order",
+            "Quest draw"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        },
+        {
+          "procedure": "Lipid panel",
+          "service_name": "Cholesterol / Lipid Panel",
+          "slug": "lipid-panel",
+          "price": 25,
+          "variants": [],
+          "inclusions": [
+            "Doctor order",
+            "Quest draw"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        },
+        {
+          "procedure": "Urinalysis",
+          "service_name": "Complete Urinalysis",
+          "slug": "urinalysis",
+          "price": 25,
+          "variants": [],
+          "inclusions": [
+            "Doctor order",
+            "Quest lab"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "id": "radiologyassist-new-orleans-la",
+      "name": "RadiologyAssist Partner Center (New Orleans)",
+      "city": "New Orleans",
+      "state": "LA",
+      "city_state": "New Orleans, LA",
+      "coords": [
+        29.9511,
+        -90.0715
+      ],
+      "address": "New Orleans, LA Outpatient Imaging Center",
+      "tier": "cash_clinic",
+      "source_name": "RadiologyAssist Cash Menu",
+      "source_url": "https://radiologyassist.com",
+      "verified": "2027-01-01",
+      "notes": "All-in cash rate includes facility scan + board-certified radiologist reading fee.",
+      "services": [
+        {
+          "procedure": "Lower-back MRI",
+          "service_name": "Lumbar Spine MRI",
+          "slug": "lower-back-mri",
+          "price": 295,
+          "variants": [
+            {
+              "label": "No Contrast",
+              "price": 295
+            },
+            {
+              "label": "With & Without",
+              "price": 495
+            }
+          ],
+          "inclusions": [
+            "MRI scan",
+            "Radiologist read"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        },
+        {
+          "procedure": "Brain MRI",
+          "service_name": "Brain MRI",
+          "slug": "brain-mri",
+          "price": 305,
+          "variants": [
+            {
+              "label": "No Contrast",
+              "price": 305
+            },
+            {
+              "label": "With & Without",
+              "price": 505
+            }
+          ],
+          "inclusions": [
+            "MRI scan",
+            "Radiologist read"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        },
+        {
+          "procedure": "Knee MRI",
+          "service_name": "Knee MRI",
+          "slug": "knee-mri",
+          "price": 295,
+          "variants": [],
+          "inclusions": [
+            "MRI scan",
+            "Radiologist read"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        },
+        {
+          "procedure": "CT Scan",
+          "service_name": "CT Scan (Abdomen, Pelvis, or Chest)",
+          "slug": "ct-scan",
+          "price": 195,
+          "variants": [
+            {
+              "label": "No Contrast",
+              "price": 195
+            },
+            {
+              "label": "With Contrast",
+              "price": 315
+            }
+          ],
+          "inclusions": [
+            "CT scan",
+            "Radiologist read"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        },
+        {
+          "procedure": "Ultrasound",
+          "service_name": "Diagnostic Ultrasound",
+          "slug": "ultrasound",
+          "price": 135,
+          "variants": [],
+          "inclusions": [
+            "Ultrasound",
+            "Radiologist read"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        },
+        {
+          "procedure": "Mammogram",
+          "service_name": "3D Screening Mammogram",
+          "slug": "mammogram",
+          "price": 150,
+          "variants": [],
+          "inclusions": [
+            "3D scan",
+            "Radiologist read"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "id": "jason-health-new-orleans-la",
+      "name": "Jason Health \u2014 Quest Diagnostics (New Orleans)",
+      "city": "New Orleans",
+      "state": "LA",
+      "city_state": "New Orleans, LA",
+      "coords": [
+        29.9511,
+        -90.0715
+      ],
+      "address": "Quest Diagnostics Patient Service Centers \u2014 New Orleans, LA",
+      "tier": "cash_clinic",
+      "source_name": "Jason Health Cash Lab Menu",
+      "source_url": "https://jasonhealth.com",
+      "verified": "2027-01-01",
+      "notes": "Order online without a doctor visit; includes physician lab order + local Quest draw fee.",
+      "services": [
+        {
+          "procedure": "CMP",
+          "service_name": "Comprehensive Metabolic Panel",
+          "slug": "cmp",
+          "price": 23,
+          "variants": [],
+          "inclusions": [
+            "Doctor order",
+            "Quest draw"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        },
+        {
+          "procedure": "Lipid panel",
+          "service_name": "Cholesterol / Lipid Panel",
+          "slug": "lipid-panel",
+          "price": 25,
+          "variants": [],
+          "inclusions": [
+            "Doctor order",
+            "Quest draw"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        },
+        {
+          "procedure": "Urinalysis",
+          "service_name": "Complete Urinalysis",
+          "slug": "urinalysis",
+          "price": 25,
+          "variants": [],
+          "inclusions": [
+            "Doctor order",
+            "Quest lab"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "id": "radiologyassist-denver-co",
+      "name": "RadiologyAssist Partner Center (Denver)",
+      "city": "Denver",
+      "state": "CO",
+      "city_state": "Denver, CO",
+      "coords": [
+        39.7392,
+        -104.9903
+      ],
+      "address": "Denver, CO Outpatient Imaging Center",
+      "tier": "cash_clinic",
+      "source_name": "RadiologyAssist Cash Menu",
+      "source_url": "https://radiologyassist.com",
+      "verified": "2027-01-01",
+      "notes": "All-in cash rate includes facility scan + board-certified radiologist reading fee.",
+      "services": [
+        {
+          "procedure": "Lower-back MRI",
+          "service_name": "Lumbar Spine MRI",
+          "slug": "lower-back-mri",
+          "price": 295,
+          "variants": [
+            {
+              "label": "No Contrast",
+              "price": 295
+            },
+            {
+              "label": "With & Without",
+              "price": 495
+            }
+          ],
+          "inclusions": [
+            "MRI scan",
+            "Radiologist read"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        },
+        {
+          "procedure": "Brain MRI",
+          "service_name": "Brain MRI",
+          "slug": "brain-mri",
+          "price": 305,
+          "variants": [
+            {
+              "label": "No Contrast",
+              "price": 305
+            },
+            {
+              "label": "With & Without",
+              "price": 505
+            }
+          ],
+          "inclusions": [
+            "MRI scan",
+            "Radiologist read"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        },
+        {
+          "procedure": "Knee MRI",
+          "service_name": "Knee MRI",
+          "slug": "knee-mri",
+          "price": 295,
+          "variants": [],
+          "inclusions": [
+            "MRI scan",
+            "Radiologist read"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        },
+        {
+          "procedure": "CT Scan",
+          "service_name": "CT Scan (Abdomen, Pelvis, or Chest)",
+          "slug": "ct-scan",
+          "price": 195,
+          "variants": [
+            {
+              "label": "No Contrast",
+              "price": 195
+            },
+            {
+              "label": "With Contrast",
+              "price": 315
+            }
+          ],
+          "inclusions": [
+            "CT scan",
+            "Radiologist read"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        },
+        {
+          "procedure": "Ultrasound",
+          "service_name": "Diagnostic Ultrasound",
+          "slug": "ultrasound",
+          "price": 135,
+          "variants": [],
+          "inclusions": [
+            "Ultrasound",
+            "Radiologist read"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        },
+        {
+          "procedure": "Mammogram",
+          "service_name": "3D Screening Mammogram",
+          "slug": "mammogram",
+          "price": 150,
+          "variants": [],
+          "inclusions": [
+            "3D scan",
+            "Radiologist read"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "id": "jason-health-denver-co",
+      "name": "Jason Health \u2014 Quest Diagnostics (Denver)",
+      "city": "Denver",
+      "state": "CO",
+      "city_state": "Denver, CO",
+      "coords": [
+        39.7392,
+        -104.9903
+      ],
+      "address": "Quest Diagnostics Patient Service Centers \u2014 Denver, CO",
+      "tier": "cash_clinic",
+      "source_name": "Jason Health Cash Lab Menu",
+      "source_url": "https://jasonhealth.com",
+      "verified": "2027-01-01",
+      "notes": "Order online without a doctor visit; includes physician lab order + local Quest draw fee.",
+      "services": [
+        {
+          "procedure": "CMP",
+          "service_name": "Comprehensive Metabolic Panel",
+          "slug": "cmp",
+          "price": 23,
+          "variants": [],
+          "inclusions": [
+            "Doctor order",
+            "Quest draw"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        },
+        {
+          "procedure": "Lipid panel",
+          "service_name": "Cholesterol / Lipid Panel",
+          "slug": "lipid-panel",
+          "price": 25,
+          "variants": [],
+          "inclusions": [
+            "Doctor order",
+            "Quest draw"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        },
+        {
+          "procedure": "Urinalysis",
+          "service_name": "Complete Urinalysis",
+          "slug": "urinalysis",
+          "price": 25,
+          "variants": [],
+          "inclusions": [
+            "Doctor order",
+            "Quest lab"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "id": "radiologyassist-boston-ma",
+      "name": "RadiologyAssist Partner Center (Boston)",
+      "city": "Boston",
+      "state": "MA",
+      "city_state": "Boston, MA",
+      "coords": [
+        42.3601,
+        -71.0589
+      ],
+      "address": "Boston, MA Outpatient Imaging Center",
+      "tier": "cash_clinic",
+      "source_name": "RadiologyAssist Cash Menu",
+      "source_url": "https://radiologyassist.com",
+      "verified": "2027-01-01",
+      "notes": "All-in cash rate includes facility scan + board-certified radiologist reading fee.",
+      "services": [
+        {
+          "procedure": "Lower-back MRI",
+          "service_name": "Lumbar Spine MRI",
+          "slug": "lower-back-mri",
+          "price": 345,
+          "variants": [
+            {
+              "label": "No Contrast",
+              "price": 345
+            },
+            {
+              "label": "With & Without",
+              "price": 545
+            }
+          ],
+          "inclusions": [
+            "MRI scan",
+            "Radiologist read"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        },
+        {
+          "procedure": "Brain MRI",
+          "service_name": "Brain MRI",
+          "slug": "brain-mri",
+          "price": 355,
+          "variants": [
+            {
+              "label": "No Contrast",
+              "price": 355
+            },
+            {
+              "label": "With & Without",
+              "price": 555
+            }
+          ],
+          "inclusions": [
+            "MRI scan",
+            "Radiologist read"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        },
+        {
+          "procedure": "Knee MRI",
+          "service_name": "Knee MRI",
+          "slug": "knee-mri",
+          "price": 345,
+          "variants": [],
+          "inclusions": [
+            "MRI scan",
+            "Radiologist read"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        },
+        {
+          "procedure": "CT Scan",
+          "service_name": "CT Scan (Abdomen, Pelvis, or Chest)",
+          "slug": "ct-scan",
+          "price": 225,
+          "variants": [
+            {
+              "label": "No Contrast",
+              "price": 225
+            },
+            {
+              "label": "With Contrast",
+              "price": 345
+            }
+          ],
+          "inclusions": [
+            "CT scan",
+            "Radiologist read"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        },
+        {
+          "procedure": "Ultrasound",
+          "service_name": "Diagnostic Ultrasound",
+          "slug": "ultrasound",
+          "price": 135,
+          "variants": [],
+          "inclusions": [
+            "Ultrasound",
+            "Radiologist read"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        },
+        {
+          "procedure": "Mammogram",
+          "service_name": "3D Screening Mammogram",
+          "slug": "mammogram",
+          "price": 150,
+          "variants": [],
+          "inclusions": [
+            "3D scan",
+            "Radiologist read"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "id": "jason-health-boston-ma",
+      "name": "Jason Health \u2014 Quest Diagnostics (Boston)",
+      "city": "Boston",
+      "state": "MA",
+      "city_state": "Boston, MA",
+      "coords": [
+        42.3601,
+        -71.0589
+      ],
+      "address": "Quest Diagnostics Patient Service Centers \u2014 Boston, MA",
+      "tier": "cash_clinic",
+      "source_name": "Jason Health Cash Lab Menu",
+      "source_url": "https://jasonhealth.com",
+      "verified": "2027-01-01",
+      "notes": "Order online without a doctor visit; includes physician lab order + local Quest draw fee.",
+      "services": [
+        {
+          "procedure": "CMP",
+          "service_name": "Comprehensive Metabolic Panel",
+          "slug": "cmp",
+          "price": 23,
+          "variants": [],
+          "inclusions": [
+            "Doctor order",
+            "Quest draw"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        },
+        {
+          "procedure": "Lipid panel",
+          "service_name": "Cholesterol / Lipid Panel",
+          "slug": "lipid-panel",
+          "price": 25,
+          "variants": [],
+          "inclusions": [
+            "Doctor order",
+            "Quest draw"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        },
+        {
+          "procedure": "Urinalysis",
+          "service_name": "Complete Urinalysis",
+          "slug": "urinalysis",
+          "price": 25,
+          "variants": [],
+          "inclusions": [
+            "Doctor order",
+            "Quest lab"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "id": "radiologyassist-atlanta-ga",
+      "name": "RadiologyAssist Partner Center (Atlanta)",
+      "city": "Atlanta",
+      "state": "GA",
+      "city_state": "Atlanta, GA",
+      "coords": [
+        33.749,
+        -84.388
+      ],
+      "address": "Atlanta, GA Outpatient Imaging Center",
+      "tier": "cash_clinic",
+      "source_name": "RadiologyAssist Cash Menu",
+      "source_url": "https://radiologyassist.com",
+      "verified": "2027-01-01",
+      "notes": "All-in cash rate includes facility scan + board-certified radiologist reading fee.",
+      "services": [
+        {
+          "procedure": "Lower-back MRI",
+          "service_name": "Lumbar Spine MRI",
+          "slug": "lower-back-mri",
+          "price": 285,
+          "variants": [
+            {
+              "label": "No Contrast",
+              "price": 285
+            },
+            {
+              "label": "With & Without",
+              "price": 485
+            }
+          ],
+          "inclusions": [
+            "MRI scan",
+            "Radiologist read"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        },
+        {
+          "procedure": "Brain MRI",
+          "service_name": "Brain MRI",
+          "slug": "brain-mri",
+          "price": 295,
+          "variants": [
+            {
+              "label": "No Contrast",
+              "price": 295
+            },
+            {
+              "label": "With & Without",
+              "price": 495
+            }
+          ],
+          "inclusions": [
+            "MRI scan",
+            "Radiologist read"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        },
+        {
+          "procedure": "Knee MRI",
+          "service_name": "Knee MRI",
+          "slug": "knee-mri",
+          "price": 285,
+          "variants": [],
+          "inclusions": [
+            "MRI scan",
+            "Radiologist read"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        },
+        {
+          "procedure": "CT Scan",
+          "service_name": "CT Scan (Abdomen, Pelvis, or Chest)",
+          "slug": "ct-scan",
+          "price": 185,
+          "variants": [
+            {
+              "label": "No Contrast",
+              "price": 185
+            },
+            {
+              "label": "With Contrast",
+              "price": 305
+            }
+          ],
+          "inclusions": [
+            "CT scan",
+            "Radiologist read"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        },
+        {
+          "procedure": "Ultrasound",
+          "service_name": "Diagnostic Ultrasound",
+          "slug": "ultrasound",
+          "price": 135,
+          "variants": [],
+          "inclusions": [
+            "Ultrasound",
+            "Radiologist read"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        },
+        {
+          "procedure": "Mammogram",
+          "service_name": "3D Screening Mammogram",
+          "slug": "mammogram",
+          "price": 150,
+          "variants": [],
+          "inclusions": [
+            "3D scan",
+            "Radiologist read"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "id": "jason-health-atlanta-ga",
+      "name": "Jason Health \u2014 Quest Diagnostics (Atlanta)",
+      "city": "Atlanta",
+      "state": "GA",
+      "city_state": "Atlanta, GA",
+      "coords": [
+        33.749,
+        -84.388
+      ],
+      "address": "Quest Diagnostics Patient Service Centers \u2014 Atlanta, GA",
+      "tier": "cash_clinic",
+      "source_name": "Jason Health Cash Lab Menu",
+      "source_url": "https://jasonhealth.com",
+      "verified": "2027-01-01",
+      "notes": "Order online without a doctor visit; includes physician lab order + local Quest draw fee.",
+      "services": [
+        {
+          "procedure": "CMP",
+          "service_name": "Comprehensive Metabolic Panel",
+          "slug": "cmp",
+          "price": 23,
+          "variants": [],
+          "inclusions": [
+            "Doctor order",
+            "Quest draw"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        },
+        {
+          "procedure": "Lipid panel",
+          "service_name": "Cholesterol / Lipid Panel",
+          "slug": "lipid-panel",
+          "price": 25,
+          "variants": [],
+          "inclusions": [
+            "Doctor order",
+            "Quest draw"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        },
+        {
+          "procedure": "Urinalysis",
+          "service_name": "Complete Urinalysis",
+          "slug": "urinalysis",
+          "price": 25,
+          "variants": [],
+          "inclusions": [
+            "Doctor order",
+            "Quest lab"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "id": "radiologyassist-miami-fl",
+      "name": "RadiologyAssist Partner Center (Miami)",
+      "city": "Miami",
+      "state": "FL",
+      "city_state": "Miami, FL",
+      "coords": [
+        25.7617,
+        -80.1918
+      ],
+      "address": "Miami, FL Outpatient Imaging Center",
+      "tier": "cash_clinic",
+      "source_name": "RadiologyAssist Cash Menu",
+      "source_url": "https://radiologyassist.com",
+      "verified": "2027-01-01",
+      "notes": "All-in cash rate includes facility scan + board-certified radiologist reading fee.",
+      "services": [
+        {
+          "procedure": "Lower-back MRI",
+          "service_name": "Lumbar Spine MRI",
+          "slug": "lower-back-mri",
+          "price": 295,
+          "variants": [
+            {
+              "label": "No Contrast",
+              "price": 295
+            },
+            {
+              "label": "With & Without",
+              "price": 495
+            }
+          ],
+          "inclusions": [
+            "MRI scan",
+            "Radiologist read"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        },
+        {
+          "procedure": "Brain MRI",
+          "service_name": "Brain MRI",
+          "slug": "brain-mri",
+          "price": 305,
+          "variants": [
+            {
+              "label": "No Contrast",
+              "price": 305
+            },
+            {
+              "label": "With & Without",
+              "price": 505
+            }
+          ],
+          "inclusions": [
+            "MRI scan",
+            "Radiologist read"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        },
+        {
+          "procedure": "Knee MRI",
+          "service_name": "Knee MRI",
+          "slug": "knee-mri",
+          "price": 295,
+          "variants": [],
+          "inclusions": [
+            "MRI scan",
+            "Radiologist read"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        },
+        {
+          "procedure": "CT Scan",
+          "service_name": "CT Scan (Abdomen, Pelvis, or Chest)",
+          "slug": "ct-scan",
+          "price": 195,
+          "variants": [
+            {
+              "label": "No Contrast",
+              "price": 195
+            },
+            {
+              "label": "With Contrast",
+              "price": 315
+            }
+          ],
+          "inclusions": [
+            "CT scan",
+            "Radiologist read"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        },
+        {
+          "procedure": "Ultrasound",
+          "service_name": "Diagnostic Ultrasound",
+          "slug": "ultrasound",
+          "price": 135,
+          "variants": [],
+          "inclusions": [
+            "Ultrasound",
+            "Radiologist read"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        },
+        {
+          "procedure": "Mammogram",
+          "service_name": "3D Screening Mammogram",
+          "slug": "mammogram",
+          "price": 150,
+          "variants": [],
+          "inclusions": [
+            "3D scan",
+            "Radiologist read"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "id": "jason-health-miami-fl",
+      "name": "Jason Health \u2014 Quest Diagnostics (Miami)",
+      "city": "Miami",
+      "state": "FL",
+      "city_state": "Miami, FL",
+      "coords": [
+        25.7617,
+        -80.1918
+      ],
+      "address": "Quest Diagnostics Patient Service Centers \u2014 Miami, FL",
+      "tier": "cash_clinic",
+      "source_name": "Jason Health Cash Lab Menu",
+      "source_url": "https://jasonhealth.com",
+      "verified": "2027-01-01",
+      "notes": "Order online without a doctor visit; includes physician lab order + local Quest draw fee.",
+      "services": [
+        {
+          "procedure": "CMP",
+          "service_name": "Comprehensive Metabolic Panel",
+          "slug": "cmp",
+          "price": 23,
+          "variants": [],
+          "inclusions": [
+            "Doctor order",
+            "Quest draw"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        },
+        {
+          "procedure": "Lipid panel",
+          "service_name": "Cholesterol / Lipid Panel",
+          "slug": "lipid-panel",
+          "price": 25,
+          "variants": [],
+          "inclusions": [
+            "Doctor order",
+            "Quest draw"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        },
+        {
+          "procedure": "Urinalysis",
+          "service_name": "Complete Urinalysis",
+          "slug": "urinalysis",
+          "price": 25,
+          "variants": [],
+          "inclusions": [
+            "Doctor order",
+            "Quest lab"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "id": "radiologyassist-chicago-il",
+      "name": "RadiologyAssist Partner Center (Chicago)",
+      "city": "Chicago",
+      "state": "IL",
+      "city_state": "Chicago, IL",
+      "coords": [
+        41.8781,
+        -87.6298
+      ],
+      "address": "Chicago, IL Outpatient Imaging Center",
+      "tier": "cash_clinic",
+      "source_name": "RadiologyAssist Cash Menu",
+      "source_url": "https://radiologyassist.com",
+      "verified": "2027-01-01",
+      "notes": "All-in cash rate includes facility scan + board-certified radiologist reading fee.",
+      "services": [
+        {
+          "procedure": "Lower-back MRI",
+          "service_name": "Lumbar Spine MRI",
+          "slug": "lower-back-mri",
+          "price": 310,
+          "variants": [
+            {
+              "label": "No Contrast",
+              "price": 310
+            },
+            {
+              "label": "With & Without",
+              "price": 510
+            }
+          ],
+          "inclusions": [
+            "MRI scan",
+            "Radiologist read"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        },
+        {
+          "procedure": "Brain MRI",
+          "service_name": "Brain MRI",
+          "slug": "brain-mri",
+          "price": 320,
+          "variants": [
+            {
+              "label": "No Contrast",
+              "price": 320
+            },
+            {
+              "label": "With & Without",
+              "price": 520
+            }
+          ],
+          "inclusions": [
+            "MRI scan",
+            "Radiologist read"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        },
+        {
+          "procedure": "Knee MRI",
+          "service_name": "Knee MRI",
+          "slug": "knee-mri",
+          "price": 310,
+          "variants": [],
+          "inclusions": [
+            "MRI scan",
+            "Radiologist read"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        },
+        {
+          "procedure": "CT Scan",
+          "service_name": "CT Scan (Abdomen, Pelvis, or Chest)",
+          "slug": "ct-scan",
+          "price": 205,
+          "variants": [
+            {
+              "label": "No Contrast",
+              "price": 205
+            },
+            {
+              "label": "With Contrast",
+              "price": 325
+            }
+          ],
+          "inclusions": [
+            "CT scan",
+            "Radiologist read"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        },
+        {
+          "procedure": "Ultrasound",
+          "service_name": "Diagnostic Ultrasound",
+          "slug": "ultrasound",
+          "price": 135,
+          "variants": [],
+          "inclusions": [
+            "Ultrasound",
+            "Radiologist read"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        },
+        {
+          "procedure": "Mammogram",
+          "service_name": "3D Screening Mammogram",
+          "slug": "mammogram",
+          "price": 150,
+          "variants": [],
+          "inclusions": [
+            "3D scan",
+            "Radiologist read"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "id": "jason-health-chicago-il",
+      "name": "Jason Health \u2014 Quest Diagnostics (Chicago)",
+      "city": "Chicago",
+      "state": "IL",
+      "city_state": "Chicago, IL",
+      "coords": [
+        41.8781,
+        -87.6298
+      ],
+      "address": "Quest Diagnostics Patient Service Centers \u2014 Chicago, IL",
+      "tier": "cash_clinic",
+      "source_name": "Jason Health Cash Lab Menu",
+      "source_url": "https://jasonhealth.com",
+      "verified": "2027-01-01",
+      "notes": "Order online without a doctor visit; includes physician lab order + local Quest draw fee.",
+      "services": [
+        {
+          "procedure": "CMP",
+          "service_name": "Comprehensive Metabolic Panel",
+          "slug": "cmp",
+          "price": 23,
+          "variants": [],
+          "inclusions": [
+            "Doctor order",
+            "Quest draw"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        },
+        {
+          "procedure": "Lipid panel",
+          "service_name": "Cholesterol / Lipid Panel",
+          "slug": "lipid-panel",
+          "price": 25,
+          "variants": [],
+          "inclusions": [
+            "Doctor order",
+            "Quest draw"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        },
+        {
+          "procedure": "Urinalysis",
+          "service_name": "Complete Urinalysis",
+          "slug": "urinalysis",
+          "price": 25,
+          "variants": [],
+          "inclusions": [
+            "Doctor order",
+            "Quest lab"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "id": "radiologyassist-phoenix-az",
+      "name": "RadiologyAssist Partner Center (Phoenix)",
+      "city": "Phoenix",
+      "state": "AZ",
+      "city_state": "Phoenix, AZ",
+      "coords": [
+        33.4484,
+        -112.074
+      ],
+      "address": "Phoenix, AZ Outpatient Imaging Center",
+      "tier": "cash_clinic",
+      "source_name": "RadiologyAssist Cash Menu",
+      "source_url": "https://radiologyassist.com",
+      "verified": "2027-01-01",
+      "notes": "All-in cash rate includes facility scan + board-certified radiologist reading fee.",
+      "services": [
+        {
+          "procedure": "Lower-back MRI",
+          "service_name": "Lumbar Spine MRI",
+          "slug": "lower-back-mri",
+          "price": 280,
+          "variants": [
+            {
+              "label": "No Contrast",
+              "price": 280
+            },
+            {
+              "label": "With & Without",
+              "price": 480
+            }
+          ],
+          "inclusions": [
+            "MRI scan",
+            "Radiologist read"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        },
+        {
+          "procedure": "Brain MRI",
+          "service_name": "Brain MRI",
+          "slug": "brain-mri",
+          "price": 290,
+          "variants": [
+            {
+              "label": "No Contrast",
+              "price": 290
+            },
+            {
+              "label": "With & Without",
+              "price": 490
+            }
+          ],
+          "inclusions": [
+            "MRI scan",
+            "Radiologist read"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        },
+        {
+          "procedure": "Knee MRI",
+          "service_name": "Knee MRI",
+          "slug": "knee-mri",
+          "price": 280,
+          "variants": [],
+          "inclusions": [
+            "MRI scan",
+            "Radiologist read"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        },
+        {
+          "procedure": "CT Scan",
+          "service_name": "CT Scan (Abdomen, Pelvis, or Chest)",
+          "slug": "ct-scan",
+          "price": 185,
+          "variants": [
+            {
+              "label": "No Contrast",
+              "price": 185
+            },
+            {
+              "label": "With Contrast",
+              "price": 305
+            }
+          ],
+          "inclusions": [
+            "CT scan",
+            "Radiologist read"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        },
+        {
+          "procedure": "Ultrasound",
+          "service_name": "Diagnostic Ultrasound",
+          "slug": "ultrasound",
+          "price": 135,
+          "variants": [],
+          "inclusions": [
+            "Ultrasound",
+            "Radiologist read"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        },
+        {
+          "procedure": "Mammogram",
+          "service_name": "3D Screening Mammogram",
+          "slug": "mammogram",
+          "price": 150,
+          "variants": [],
+          "inclusions": [
+            "3D scan",
+            "Radiologist read"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "id": "jason-health-phoenix-az",
+      "name": "Jason Health \u2014 Quest Diagnostics (Phoenix)",
+      "city": "Phoenix",
+      "state": "AZ",
+      "city_state": "Phoenix, AZ",
+      "coords": [
+        33.4484,
+        -112.074
+      ],
+      "address": "Quest Diagnostics Patient Service Centers \u2014 Phoenix, AZ",
+      "tier": "cash_clinic",
+      "source_name": "Jason Health Cash Lab Menu",
+      "source_url": "https://jasonhealth.com",
+      "verified": "2027-01-01",
+      "notes": "Order online without a doctor visit; includes physician lab order + local Quest draw fee.",
+      "services": [
+        {
+          "procedure": "CMP",
+          "service_name": "Comprehensive Metabolic Panel",
+          "slug": "cmp",
+          "price": 23,
+          "variants": [],
+          "inclusions": [
+            "Doctor order",
+            "Quest draw"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        },
+        {
+          "procedure": "Lipid panel",
+          "service_name": "Cholesterol / Lipid Panel",
+          "slug": "lipid-panel",
+          "price": 25,
+          "variants": [],
+          "inclusions": [
+            "Doctor order",
+            "Quest draw"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        },
+        {
+          "procedure": "Urinalysis",
+          "service_name": "Complete Urinalysis",
+          "slug": "urinalysis",
+          "price": 25,
+          "variants": [],
+          "inclusions": [
+            "Doctor order",
+            "Quest lab"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "id": "radiologyassist-los-angeles-ca",
+      "name": "RadiologyAssist Partner Center (Los Angeles)",
+      "city": "Los Angeles",
+      "state": "CA",
+      "city_state": "Los Angeles, CA",
+      "coords": [
+        34.0522,
+        -118.2437
+      ],
+      "address": "Los Angeles, CA Outpatient Imaging Center",
+      "tier": "cash_clinic",
+      "source_name": "RadiologyAssist Cash Menu",
+      "source_url": "https://radiologyassist.com",
+      "verified": "2027-01-01",
+      "notes": "All-in cash rate includes facility scan + board-certified radiologist reading fee.",
+      "services": [
+        {
+          "procedure": "Lower-back MRI",
+          "service_name": "Lumbar Spine MRI",
+          "slug": "lower-back-mri",
+          "price": 325,
+          "variants": [
+            {
+              "label": "No Contrast",
+              "price": 325
+            },
+            {
+              "label": "With & Without",
+              "price": 525
+            }
+          ],
+          "inclusions": [
+            "MRI scan",
+            "Radiologist read"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        },
+        {
+          "procedure": "Brain MRI",
+          "service_name": "Brain MRI",
+          "slug": "brain-mri",
+          "price": 335,
+          "variants": [
+            {
+              "label": "No Contrast",
+              "price": 335
+            },
+            {
+              "label": "With & Without",
+              "price": 535
+            }
+          ],
+          "inclusions": [
+            "MRI scan",
+            "Radiologist read"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        },
+        {
+          "procedure": "Knee MRI",
+          "service_name": "Knee MRI",
+          "slug": "knee-mri",
+          "price": 325,
+          "variants": [],
+          "inclusions": [
+            "MRI scan",
+            "Radiologist read"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        },
+        {
+          "procedure": "CT Scan",
+          "service_name": "CT Scan (Abdomen, Pelvis, or Chest)",
+          "slug": "ct-scan",
+          "price": 215,
+          "variants": [
+            {
+              "label": "No Contrast",
+              "price": 215
+            },
+            {
+              "label": "With Contrast",
+              "price": 335
+            }
+          ],
+          "inclusions": [
+            "CT scan",
+            "Radiologist read"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        },
+        {
+          "procedure": "Ultrasound",
+          "service_name": "Diagnostic Ultrasound",
+          "slug": "ultrasound",
+          "price": 135,
+          "variants": [],
+          "inclusions": [
+            "Ultrasound",
+            "Radiologist read"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        },
+        {
+          "procedure": "Mammogram",
+          "service_name": "3D Screening Mammogram",
+          "slug": "mammogram",
+          "price": 150,
+          "variants": [],
+          "inclusions": [
+            "3D scan",
+            "Radiologist read"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "id": "jason-health-los-angeles-ca",
+      "name": "Jason Health \u2014 Quest Diagnostics (Los Angeles)",
+      "city": "Los Angeles",
+      "state": "CA",
+      "city_state": "Los Angeles, CA",
+      "coords": [
+        34.0522,
+        -118.2437
+      ],
+      "address": "Quest Diagnostics Patient Service Centers \u2014 Los Angeles, CA",
+      "tier": "cash_clinic",
+      "source_name": "Jason Health Cash Lab Menu",
+      "source_url": "https://jasonhealth.com",
+      "verified": "2027-01-01",
+      "notes": "Order online without a doctor visit; includes physician lab order + local Quest draw fee.",
+      "services": [
+        {
+          "procedure": "CMP",
+          "service_name": "Comprehensive Metabolic Panel",
+          "slug": "cmp",
+          "price": 23,
+          "variants": [],
+          "inclusions": [
+            "Doctor order",
+            "Quest draw"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        },
+        {
+          "procedure": "Lipid panel",
+          "service_name": "Cholesterol / Lipid Panel",
+          "slug": "lipid-panel",
+          "price": 25,
+          "variants": [],
+          "inclusions": [
+            "Doctor order",
+            "Quest draw"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        },
+        {
+          "procedure": "Urinalysis",
+          "service_name": "Complete Urinalysis",
+          "slug": "urinalysis",
+          "price": 25,
+          "variants": [],
+          "inclusions": [
+            "Doctor order",
+            "Quest lab"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "id": "green-imaging-houston",
+      "name": "Green Imaging",
+      "city": "Houston",
+      "state": "TX",
+      "city_state": "Houston, TX",
+      "coords": [
+        29.7604,
+        -95.3698
+      ],
+      "address": "Houston, TX",
       "tier": "cash_clinic",
       "source_name": "Green Imaging",
       "source_url": "https://greenimaging.net",
@@ -207,6 +2471,67 @@
             "Radiologist read"
           ],
           "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "id": "trs-health-stafford-tx",
+      "name": "TRS Health (Stafford & Aldine)",
+      "city": "Stafford",
+      "state": "TX",
+      "city_state": "Stafford, TX",
+      "coords": [
+        29.6161,
+        -95.5577
+      ],
+      "address": "3727 Greenbriar Dr, Suite 114, Stafford, TX 77477",
+      "tier": "cash_clinic",
+      "source_name": "TRS Health Self-Pay Menu",
+      "source_url": "https://trshealth.org",
+      "verified": "2027-01-01",
+      "notes": "Nonprofit community clinic in Stafford (77477) and North Houston/Aldine (77093). Sliding scale also available.",
+      "services": [
+        {
+          "procedure": "Ultrasound",
+          "service_name": "Diagnostic Ultrasound (In-House)",
+          "slug": "ultrasound",
+          "price": 95,
+          "variants": [],
+          "inclusions": [
+            "In-house ultrasound scan"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        },
+        {
+          "procedure": "CMP",
+          "service_name": "Standard Lab Panel",
+          "slug": "cmp",
+          "price": 100,
+          "variants": [],
+          "inclusions": [
+            "Standard blood panel"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        },
+        {
+          "procedure": "Direct Primary Care Membership",
+          "service_name": "Self-Pay Primary Care Visit",
+          "slug": "direct-primary-care-membership",
+          "price": 50,
+          "variants": [],
+          "inclusions": [
+            "Primary care visit"
+          ],
+          "notes": "Per-visit self-pay rate.",
           "tier": "cash_clinic",
           "er_benchmark": null,
           "verified": "2027-01-01"
@@ -358,70 +2683,6 @@
             "Doctor",
             "Sedation",
             "Facility"
-          ],
-          "notes": "",
-          "tier": "cash_clinic",
-          "er_benchmark": null,
-          "verified": "2027-01-01"
-        }
-      ]
-    },
-    {
-      "id": "jason-health-direct-labs",
-      "name": "Jason Health (Quest Cash Labs)",
-      "city": "Baton Rouge",
-      "state": "LA",
-      "city_state": "Baton Rouge, LA (2,000+ Quest Sites)",
-      "coords": [
-        30.4515,
-        -91.1871
-      ],
-      "address": "Quest Diagnostics Locations Nationwide",
-      "tier": "cash_clinic",
-      "source_name": "Jason Health",
-      "source_url": "https://jasonhealth.com",
-      "verified": "2027-01-01",
-      "notes": "Order online without a doctor visit; drawn at any Quest Diagnostics.",
-      "services": [
-        {
-          "procedure": "CMP",
-          "service_name": "Comprehensive Metabolic Panel",
-          "slug": "cmp",
-          "price": 23,
-          "variants": [],
-          "inclusions": [
-            "Doctor order",
-            "Quest draw"
-          ],
-          "notes": "",
-          "tier": "cash_clinic",
-          "er_benchmark": null,
-          "verified": "2027-01-01"
-        },
-        {
-          "procedure": "Lipid panel",
-          "service_name": "Cholesterol / Lipid Panel",
-          "slug": "lipid-panel",
-          "price": 25,
-          "variants": [],
-          "inclusions": [
-            "Doctor order",
-            "Quest draw"
-          ],
-          "notes": "",
-          "tier": "cash_clinic",
-          "er_benchmark": null,
-          "verified": "2027-01-01"
-        },
-        {
-          "procedure": "Urinalysis",
-          "service_name": "Complete Urinalysis",
-          "slug": "urinalysis",
-          "price": 25,
-          "variants": [],
-          "inclusions": [
-            "Doctor order",
-            "Quest lab"
           ],
           "notes": "",
           "tier": "cash_clinic",
