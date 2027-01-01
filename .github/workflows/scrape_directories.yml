@@ -28,8 +28,9 @@ jobs:
       - name: Run directory scraper
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: python scrape_directories.py
-
+        run: |
+  python seed_builder.py
+  python scrape_directories.py
       - name: Commit discovered_clinics.json
         run: |
           git config --local user.email "action@github.com"
