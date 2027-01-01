@@ -35,6 +35,6 @@ jobs:
         run: |
           git config --local user.email "action@github.com"
           git config --local user.name "GitHub Action"
-          git add discovered_clinics.json
+          git add discovered_clinics.json seed_providers.json
           git commit -m "Update discovered_clinics.json from cash directories" || exit 0
           git push
