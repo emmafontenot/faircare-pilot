@@ -1,0 +1,434 @@
+{
+  "meta": {
+    "schema_version": 1,
+    "generated_at": "2027-01-01"
+  },
+  "clinics": [
+    {
+      "id": "radiologyassist-nationwide",
+      "name": "RadiologyAssist Network",
+      "city": "Dallas",
+      "state": "TX",
+      "city_state": "Dallas, TX (Nationwide)",
+      "coords": [
+        32.7767,
+        -96.797
+      ],
+      "address": "Nationwide Outpatient Imaging",
+      "tier": "cash_clinic",
+      "source_name": "RadiologyAssist",
+      "source_url": "https://radiologyassist.com",
+      "verified": "2027-01-01",
+      "notes": "All-in cash rate includes scan + radiologist read across 40+ states.",
+      "services": [
+        {
+          "procedure": "Lower-back MRI",
+          "service_name": "Lumbar Spine MRI",
+          "slug": "lower-back-mri",
+          "price": 265,
+          "variants": [
+            {
+              "label": "No Contrast",
+              "price": 265
+            },
+            {
+              "label": "With & Without",
+              "price": 475
+            }
+          ],
+          "inclusions": [
+            "MRI scan",
+            "Radiologist read"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        },
+        {
+          "procedure": "Brain MRI",
+          "service_name": "Brain MRI",
+          "slug": "brain-mri",
+          "price": 275,
+          "variants": [
+            {
+              "label": "No Contrast",
+              "price": 275
+            },
+            {
+              "label": "With & Without",
+              "price": 485
+            }
+          ],
+          "inclusions": [
+            "MRI scan",
+            "Radiologist read"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        },
+        {
+          "procedure": "Knee MRI",
+          "service_name": "Knee MRI",
+          "slug": "knee-mri",
+          "price": 265,
+          "variants": [],
+          "inclusions": [
+            "MRI scan",
+            "Radiologist read"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        },
+        {
+          "procedure": "CT Scan",
+          "service_name": "CT Scan",
+          "slug": "ct-scan",
+          "price": 175,
+          "variants": [
+            {
+              "label": "No Contrast",
+              "price": 175
+            },
+            {
+              "label": "With Contrast",
+              "price": 295
+            }
+          ],
+          "inclusions": [
+            "CT scan",
+            "Radiologist read"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        },
+        {
+          "procedure": "Ultrasound",
+          "service_name": "Diagnostic Ultrasound",
+          "slug": "ultrasound",
+          "price": 135,
+          "variants": [],
+          "inclusions": [
+            "Ultrasound",
+            "Radiologist read"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        },
+        {
+          "procedure": "Mammogram",
+          "service_name": "3D Screening Mammogram",
+          "slug": "mammogram",
+          "price": 150,
+          "variants": [],
+          "inclusions": [
+            "3D scan",
+            "Radiologist read"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "id": "green-imaging-houston",
+      "name": "Green Imaging",
+      "city": "Houston",
+      "state": "TX",
+      "city_state": "Houston, TX (TX & LA Sites)",
+      "coords": [
+        29.7604,
+        -95.3698
+      ],
+      "address": "Houston, Austin, Dallas & Baton Rouge Sites",
+      "tier": "cash_clinic",
+      "source_name": "Green Imaging",
+      "source_url": "https://greenimaging.net",
+      "verified": "2027-01-01",
+      "notes": "Flat cash rate includes scan and radiologist reading fee.",
+      "services": [
+        {
+          "procedure": "Lower-back MRI",
+          "service_name": "Lumbar Spine MRI",
+          "slug": "lower-back-mri",
+          "price": 450,
+          "variants": [
+            {
+              "label": "No Contrast",
+              "price": 450
+            },
+            {
+              "label": "With & Without",
+              "price": 650
+            }
+          ],
+          "inclusions": [
+            "MRI scan",
+            "Radiologist read"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        },
+        {
+          "procedure": "CT Scan",
+          "service_name": "CT Scan",
+          "slug": "ct-scan",
+          "price": 325,
+          "variants": [],
+          "inclusions": [
+            "CT scan",
+            "Radiologist read"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        },
+        {
+          "procedure": "Ultrasound",
+          "service_name": "Diagnostic Ultrasound",
+          "slug": "ultrasound",
+          "price": 225,
+          "variants": [],
+          "inclusions": [
+            "Ultrasound",
+            "Radiologist read"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "id": "smith-medical-littleton",
+      "name": "Smith Medical Direct Specialty Care",
+      "city": "Littleton",
+      "state": "CO",
+      "city_state": "Littleton, CO",
+      "coords": [
+        39.6133,
+        -105.0166
+      ],
+      "address": "6169 S Balsam Way, Littleton, CO 80123",
+      "tier": "cash_clinic",
+      "source_name": "Smith Medical",
+      "source_url": "https://smithmedical.org",
+      "verified": "2027-01-01",
+      "notes": "All-inclusive surgical bundle (surgeon, anesthesia, facility, follow-up).",
+      "services": [
+        {
+          "procedure": "Total knee replacement",
+          "service_name": "Total Knee Arthroplasty",
+          "slug": "total-knee-replacement",
+          "price": 18500,
+          "variants": [],
+          "inclusions": [
+            "Surgeon",
+            "Anesthesia",
+            "Facility",
+            "Implant"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        },
+        {
+          "procedure": "Gallbladder surgery",
+          "service_name": "Laparoscopic Cholecystectomy",
+          "slug": "gallbladder-surgery",
+          "price": 6950,
+          "variants": [],
+          "inclusions": [
+            "Surgeon",
+            "Anesthesia",
+            "Facility"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        },
+        {
+          "procedure": "Inguinal hernia repair",
+          "service_name": "Inguinal Hernia Repair",
+          "slug": "inguinal-hernia-repair",
+          "price": 4200,
+          "variants": [
+            {
+              "label": "Unilateral",
+              "price": 4200
+            },
+            {
+              "label": "Bilateral",
+              "price": 5600
+            }
+          ],
+          "inclusions": [
+            "Surgeon",
+            "Anesthesia",
+            "Facility"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "id": "texas-free-market-surgery-austin",
+      "name": "Texas Free Market Surgery",
+      "city": "Austin",
+      "state": "TX",
+      "city_state": "Austin, TX",
+      "coords": [
+        30.2672,
+        -97.7431
+      ],
+      "address": "Austin, TX",
+      "tier": "cash_clinic",
+      "source_name": "Texas Free Market Surgery",
+      "source_url": "https://texasfreemarketsurgery.com",
+      "verified": "2027-01-01",
+      "notes": "All-in surgical bundles in Austin, TX.",
+      "services": [
+        {
+          "procedure": "Gallbladder surgery",
+          "service_name": "Gallbladder Removal",
+          "slug": "gallbladder-surgery",
+          "price": 6850,
+          "variants": [],
+          "inclusions": [
+            "Surgeon",
+            "Anesthesia",
+            "Facility"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        },
+        {
+          "procedure": "Inguinal hernia repair",
+          "service_name": "Inguinal Hernia Repair",
+          "slug": "inguinal-hernia-repair",
+          "price": 3950,
+          "variants": [
+            {
+              "label": "Unilateral",
+              "price": 3950
+            },
+            {
+              "label": "Bilateral",
+              "price": 5400
+            }
+          ],
+          "inclusions": [
+            "Surgeon",
+            "Anesthesia",
+            "Facility"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        },
+        {
+          "procedure": "Colonoscopy",
+          "service_name": "Screening/Diagnostic Colonoscopy",
+          "slug": "colonoscopy",
+          "price": 1850,
+          "variants": [],
+          "inclusions": [
+            "Doctor",
+            "Sedation",
+            "Facility"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "id": "jason-health-direct-labs",
+      "name": "Jason Health (Quest Cash Labs)",
+      "city": "Baton Rouge",
+      "state": "LA",
+      "city_state": "Baton Rouge, LA (2,000+ Quest Sites)",
+      "coords": [
+        30.4515,
+        -91.1871
+      ],
+      "address": "Quest Diagnostics Locations Nationwide",
+      "tier": "cash_clinic",
+      "source_name": "Jason Health",
+      "source_url": "https://jasonhealth.com",
+      "verified": "2027-01-01",
+      "notes": "Order online without a doctor visit; drawn at any Quest Diagnostics.",
+      "services": [
+        {
+          "procedure": "CMP",
+          "service_name": "Comprehensive Metabolic Panel",
+          "slug": "cmp",
+          "price": 23,
+          "variants": [],
+          "inclusions": [
+            "Doctor order",
+            "Quest draw"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        },
+        {
+          "procedure": "Lipid panel",
+          "service_name": "Cholesterol / Lipid Panel",
+          "slug": "lipid-panel",
+          "price": 25,
+          "variants": [],
+          "inclusions": [
+            "Doctor order",
+            "Quest draw"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        },
+        {
+          "procedure": "Urinalysis",
+          "service_name": "Complete Urinalysis",
+          "slug": "urinalysis",
+          "price": 25,
+          "variants": [],
+          "inclusions": [
+            "Doctor order",
+            "Quest lab"
+          ],
+          "notes": "",
+          "tier": "cash_clinic",
+          "er_benchmark": null,
+          "verified": "2027-01-01"
+        }
+      ]
+    }
+  ]
+}
